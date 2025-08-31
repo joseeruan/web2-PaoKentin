@@ -1,0 +1,54 @@
+body {
+  align-items: flex-start !important;
+  padding: 20px !important;
+}
+
+h1 {
+  align-self: flex-start;
+  margin-left: 20px;
+}
+
+#lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: none;
+  padding: 20px;
+  background: none;
+  box-shadow: none;
+}
+
+.bread-item {
+  background: white;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0px 2px 4px rgba(0,0,0,0.1);
+  border: 1px solid #ccc;
+}
+
+.bread-actions {
+  margin-top: 15px;
+  text-align: right;
+}
+
+.delete-btn-small {
+  background: #dc3545;
+  color: white;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.delete-btn-small:hover {
+  background: #c82333;
+}
+
+.back-link {
+  margin-left: 20px;
+  margin-top: 20px;
+  display: inline-block;
+}
